@@ -1,0 +1,9 @@
+[project]
+name = "splitsignal"
+version = "1.0.0"
+description = "SplitSignal: modular signal processing"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
